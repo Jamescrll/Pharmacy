@@ -1,0 +1,818 @@
+/* Checkout Page Specific Styles */
+.checkout-section {
+    padding: 60px 0;
+    background-color: #f0fdfa; /* Light teal background */
+}
+
+/* Enhanced Section Header */
+.section-header {
+    text-align: center;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.section-header h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 8px;
+    position: relative;
+    display: inline-block;
+}
+
+.section-header h2::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, #2dd4bf, #14b8a6);
+    border-radius: 2px;
+}
+
+.section-subtitle {
+    font-size: 1.1rem;
+    color: #6b7280;
+    margin: 0;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    margin-top: 12px;
+}
+
+.checkout-layout {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.checkout-form-container {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03), 0 6px 12px rgba(0, 0, 0, 0.02);
+    padding: 30px;
+    position: relative;
+    overflow: hidden;
+}
+
+.checkout-form-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(90deg, #2dd4bf, #14b8a6);
+}
+
+.form-section {
+    margin-bottom: 30px;
+}
+
+.form-section:last-child {
+    margin-bottom: 0;
+}
+
+.form-section h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #99f6e4;
+    padding-bottom: 15px;
+    color: #111827; /* Changed to black */
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #111827; /* Changed to black */
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #14b8a6;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.payment-options .payment-option {
+    display: block;
+    padding: 15px;
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: #f8fafc;
+}
+
+.payment-options .payment-option:hover {
+    border-color: #14b8a6;
+    background: #f0fdfa;
+}
+
+.payment-options .payment-option input:checked + .payment-details {
+    color: #111827; /* Changed to black */
+}
+
+.payment-option input {
+    margin-right: 10px;
+}
+
+.payment-details {
+    display: inline-flex;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+    font-weight: 500;
+}
+
+/* Order Summary (enhanced with teal theme) */
+.order-summary {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03), 0 6px 12px rgba(0, 0, 0, 0.02);
+    padding: 25px;
+    position: sticky;
+    top: 100px;
+    position: relative;
+    overflow: hidden;
+}
+
+.order-summary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(90deg, #2dd4bf, #14b8a6);
+}
+
+.order-summary h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #99f6e4;
+    padding-bottom: 15px;
+    color: #111827; /* Keep black text */
+}
+
+.summary-items {
+    margin-bottom: 20px;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    color: #4b5563;
+    margin-bottom: 10px;
+}
+.summary-item .item-name {
+    max-width: 70%;
+}
+
+.btn-place-order {
+    width: 100%;
+    justify-content: center;
+    margin-top: 20px;
+    padding: 15px;
+    font-size: 1.1rem;
+    background: linear-gradient(135deg, #14b8a6, #0d9488);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(13, 148, 136, 0.25);
+}
+
+.btn-place-order:hover {
+    background: linear-gradient(135deg, #0d9488, #0f766e);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(13, 148, 136, 0.35);
+}
+
+.checkout-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Order Success Page */
+.order-success-container {
+    background: #fff;
+    border-radius: 12px;
+    padding: 50px;
+    text-align: center;
+    max-width: 600px;
+    margin: 40px auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.success-icon {
+    font-size: 5rem;
+    color: #16a34a;
+    margin-bottom: 20px;
+}
+
+.order-success-container h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.order-success-container p {
+    color: #6b7280;
+    margin-bottom: 25px;
+}
+
+.order-details {
+    background: #f3f4f6;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.success-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* Pickup-specific styles */
+.pickup-notice {
+    background: linear-gradient(135deg, #ccfbf1, #99f6e4);
+    border: 1px solid #5eead4;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+}
+
+.pickup-notice p {
+    margin: 0;
+    color: #111827; /* Changed to black */
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+}
+
+.pickup-notice i {
+    color: #3b82f6; /* Changed to blue for info */
+}
+
+/* Prescription upload notice */
+.prescription-notice {
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-radius: 6px;
+    padding: 12px 16px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.prescription-notice span {
+    color: #15803d;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.prescription-notice i {
+    color: #16a34a;
+    font-size: 16px;
+}
+
+.form-group small {
+    display: block;
+    color: #6b7280;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.payment-details small {
+    display: block;
+    color: #6b7280;
+    font-size: 12px;
+    margin-top: 2px;
+}
+
+.free-pickup {
+    color: #14b8a6;
+    font-weight: 600;
+}
+
+.form-section h3 i {
+    margin-right: 8px;
+    color: #6b7280; /* Changed to neutral gray */
+}
+
+/* Specific icon colors based on context */
+.fas.fa-store {
+    color: #059669 !important; /* Green for store/pharmacy */
+}
+
+.fas.fa-credit-card {
+    color: #3b82f6 !important; /* Blue for payment */
+}
+
+.fas.fa-file-medical {
+    color: #dc2626 !important; /* Red for medical/prescription */
+}
+
+.fas.fa-exclamation-triangle {
+    color: #f59e0b !important; /* Amber for warnings */
+}
+
+.fas.fa-money-bill-wave {
+    color: #16a34a !important; /* Green for money */
+}
+
+.fas.fa-map-marker-alt {
+    color: #ef4444 !important; /* Red for location */
+}
+
+.fas.fa-info-circle {
+    color: #3b82f6 !important; /* Blue for information */
+}
+
+/* Order Success Pickup Styles */
+.pickup-info {
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+    text-align: left;
+}
+
+.pickup-info h4 {
+    color: #059669;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.pickup-info p {
+    margin: 8px 0;
+    color: #374151;
+}
+
+.pickup-info .pickup-notice {
+    background: #ecfdf5;
+    border: 1px solid #bbf7d0;
+    padding: 10px 12px;
+    border-radius: 6px;
+    margin-top: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #065f46;
+    font-weight: 500;
+}
+
+.pickup-info .pickup-notice i {
+    color: #059669;
+}
+
+/* Pickup Location Styling */
+.pickup-location {
+    background: linear-gradient(135deg, #ccfbf1, #99f6e4);
+    border: 1px solid #5eead4;
+    border-radius: 8px;
+    padding: 16px;
+    margin-top: 20px;
+}
+
+.pickup-location h4 {
+    color: #111827; /* Changed to black */
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.pickup-location p {
+    margin: 0;
+    color: #111827; /* Changed to black */
+    line-height: 1.5;
+}
+
+.pickup-location i {
+    color: #ef4444; /* Changed to red for location/map marker */
+}
+
+/* Branch Selection Styling */
+.form-group select,
+.branch-select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: #fff;
+    color: #111827; /* Changed to black */
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+    background-position: right 8px center;
+    background-repeat: no-repeat;
+    background-size: 16px;
+    appearance: none;
+    cursor: pointer;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group select:focus,
+.branch-select:focus {
+    border-color: #14b8a6;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.1);
+}
+
+.form-group select:hover,
+.branch-select:hover {
+    border-color: #14b8a6;
+}
+
+.form-group select option {
+    padding: 8px;
+    background-color: #fff;
+    color: #111827; /* Changed to black */
+}
+
+/* Error Message Styling */
+.error-message {
+    background-color: #fef2f2;
+    border: 1px solid #fecaca;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 20px;
+    color: #dc2626;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.error-message i {
+    color: #dc2626;
+    font-size: 1.1rem;
+}
+
+/* ===== RESPONSIVE DESIGN STYLES ===== */
+
+/* Tablet and smaller screens */
+@media (max-width: 1024px) {
+    .checkout-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .order-summary {
+        position: static;
+        margin-top: 0;
+    }
+    
+    .checkout-form-container {
+        padding: 25px;
+    }
+}
+
+/* Mobile phones and small tablets */
+@media (max-width: 768px) {
+    .checkout-section {
+        padding: 30px 0;
+    }
+    
+    .container {
+        padding: 0 15px;
+    }
+    
+    .section-header h2 {
+        font-size: 2rem;
+        margin-bottom: 6px;
+    }
+    
+    .section-header h2::after {
+        width: 60px;
+        height: 3px;
+    }
+    
+    .section-subtitle {
+        font-size: 1rem;
+        margin-top: 10px;
+    }
+    
+    .section-header {
+        margin-bottom: 30px;
+    }
+    
+    .checkout-form-container {
+        padding: 20px;
+        border-radius: 6px;
+    }
+    
+    .form-section {
+        margin-bottom: 25px;
+    }
+    
+    .form-section h3 {
+        font-size: 1.3rem;
+        margin-bottom: 15px;
+        padding-bottom: 12px;
+    }
+    
+    .form-group {
+        margin-bottom: 18px;
+    }
+    
+    .form-group input,
+    .form-group textarea,
+    .form-group select,
+    .branch-select {
+        padding: 14px 12px;
+        font-size: 16px; /* Prevents zoom on iOS */
+        border-radius: 6px;
+    }
+    
+    .form-group label {
+        font-size: 14px;
+        margin-bottom: 6px;
+    }
+    
+    .form-group small {
+        font-size: 11px;
+    }
+    
+    /* Payment options */
+    .payment-options .payment-option {
+        padding: 12px;
+        margin-bottom: 10px;
+    }
+    
+    .payment-details {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+    
+    .payment-details small {
+        margin-top: 0;
+    }
+    
+    /* Order summary */
+    .order-summary {
+        padding: 20px;
+        border-radius: 6px;
+    }
+    
+    .order-summary h3 {
+        font-size: 1.3rem;
+        margin-bottom: 15px;
+        padding-bottom: 12px;
+    }
+    
+    .summary-item {
+        font-size: 0.85rem;
+        margin-bottom: 8px;
+        flex-wrap: wrap;
+    }
+    
+    .summary-item .item-name {
+        max-width: 100%;
+        margin-bottom: 2px;
+    }
+    
+    .btn-place-order {
+        padding: 16px;
+        font-size: 1rem;
+        border-radius: 6px;
+    }
+    
+    /* Prescription upload section */
+    .prescription-section {
+        padding: 15px;
+        margin: 15px 0;
+    }
+    
+    .prescription-preview {
+        gap: 8px;
+    }
+    
+    .prescription-file {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .prescription-file .file-name {
+        font-size: 10px;
+        padding: 3px;
+    }
+    
+    .prescription-file .remove-btn {
+        width: 20px;
+        height: 20px;
+        font-size: 10px;
+    }
+    
+    /* Pickup notice */
+    .pickup-notice,
+    .prescription-notice {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+    
+    .pickup-location {
+        padding: 12px;
+        margin-top: 15px;
+    }
+    
+    .pickup-location h4 {
+        font-size: 14px;
+    }
+    
+    .pickup-location p {
+        font-size: 13px;
+    }
+}
+
+/* Small mobile phones */
+@media (max-width: 480px) {
+    .checkout-section {
+        padding: 20px 0;
+    }
+    
+    .container {
+        padding: 0 10px;
+    }
+    
+    .section-header h2 {
+        font-size: 1.8rem;
+    }
+    
+    .section-header h2::after {
+        width: 50px;
+        height: 3px;
+    }
+    
+    .section-subtitle {
+        font-size: 0.95rem;
+    }
+    
+    .checkout-form-container {
+        padding: 15px;
+    }
+    
+    .form-section h3 {
+        font-size: 1.2rem;
+    }
+    
+    .form-group input,
+    .form-group textarea,
+    .form-group select,
+    .branch-select {
+        padding: 12px 10px;
+    }
+    
+    .order-summary {
+        padding: 15px;
+    }
+    
+    .order-summary h3 {
+        font-size: 1.2rem;
+    }
+    
+    .summary-item {
+        font-size: 0.8rem;
+    }
+    
+    .btn-place-order {
+        padding: 14px;
+        font-size: 0.95rem;
+    }
+    
+    /* Prescription files on small screens */
+    .prescription-preview {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .prescription-file {
+        width: 120px;
+        height: 120px;
+    }
+    
+    /* Stack payment option content */
+    .payment-details {
+        gap: 3px;
+    }
+    
+    .payment-details i {
+        font-size: 16px;
+    }
+    
+    /* Success page responsiveness */
+    .order-success-container {
+        padding: 30px 20px;
+        margin: 20px auto;
+    }
+    
+    .success-icon {
+        font-size: 4rem;
+    }
+    
+    .order-success-container h2 {
+        font-size: 1.6rem;
+    }
+    
+    .success-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .success-actions .btn-primary,
+    .success-actions .btn-secondary {
+        width: 100%;
+        padding: 12px;
+    }
+}
+
+/* Extra small screens */
+@media (max-width: 360px) {
+    .checkout-form-container {
+        padding: 12px;
+    }
+    
+    .form-section {
+        margin-bottom: 20px;
+    }
+    
+    .form-section h3 {
+        font-size: 1.1rem;
+        margin-bottom: 12px;
+    }
+    
+    .order-summary {
+        padding: 12px;
+    }
+    
+    .summary-item .item-name {
+        font-size: 0.75rem;
+        line-height: 1.3;
+    }
+    
+    .prescription-file {
+        width: 90px;
+        height: 90px;
+    }
+}
+
+/* Landscape orientation on phones */
+@media (max-width: 768px) and (orientation: landscape) {
+    .checkout-section {
+        padding: 20px 0;
+    }
+    
+    .section-header h2 {
+        font-size: 1.6rem;
+        margin-bottom: 15px;
+    }
+    
+    .form-section {
+        margin-bottom: 20px;
+    }
+    
+    .order-summary {
+        position: static;
+    }
+}
+
+/* High-DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+        border-width: 0.5px;
+    }
+}

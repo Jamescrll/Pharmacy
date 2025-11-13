@@ -1,0 +1,124 @@
+/* 
+ * Global fix for all customer pages 
+ * This ensures that content is visible and not hidden by the header
+ */
+
+/* Override the sticky/fixed header in mobile view to show all content */
+@media screen and (max-width: 768px) {
+    /* Fix header position */
+    .header {
+        position: relative !important;
+        top: auto !important;
+    }
+    
+    /* Add appropriate spacing for content */
+    body {
+        padding-top: 0 !important;
+    }
+    
+    main {
+        margin-top: 0 !important;
+        padding-top: 20px !important;
+    }
+    
+    /* Ensure the featured products section has proper spacing */
+    .featured-products {
+        padding-top: 25px !important;
+    }
+    
+    /* Ensure sidedrawer still works properly */
+    .side-drawer, 
+    .drawer-overlay {
+        position: fixed !important;
+    }
+    
+    /* Fix spacing in various sections */
+    .section-header {
+        margin-top: 15px;
+    }
+    
+    /* Make sure nothing else is using fixed positioning inappropriately */
+    .cart-dropdown,
+    .search-suggestions {
+        position: absolute !important;
+    }
+}
+
+/* Add additional padding for very small screens */
+@media screen and (max-width: 480px) {
+    main {
+        padding-top: 10px !important;
+    }
+}
+
+/* Notification Badge Styles for Sidebar */
+.notification-badge {
+    background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+    color: white !important;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 50%;
+    margin-left: 8px;
+    min-width: 18px;
+    height: 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    animation: pulse-badge 2s infinite;
+    box-shadow: 0 2px 4px rgba(220, 38, 38, 0.3);
+    position: relative;
+    top: -1px;
+}
+
+/* Pulse animation for notification badge */
+@keyframes pulse-badge {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.1);
+        opacity: 0.9;
+    }
+}
+
+/* Hide badge when count is 0 */
+.notification-badge.hidden {
+    display: none !important;
+}
+
+/* Make badge more prominent when count > 0 */
+.notification-badge.active {
+    animation: pulse-badge 1.5s infinite, glow-badge 3s infinite;
+}
+
+@keyframes glow-badge {
+    0%, 100% {
+        box-shadow: 0 2px 4px rgba(220, 38, 38, 0.3);
+    }
+    50% {
+        box-shadow: 0 2px 8px rgba(220, 38, 38, 0.6), 0 0 12px rgba(220, 38, 38, 0.4);
+    }
+}
+
+/* Responsive badge adjustments */
+@media screen and (max-width: 768px) {
+    .notification-badge {
+        font-size: 0.7rem;
+        padding: 1px 5px;
+        min-width: 16px;
+        height: 16px;
+        margin-left: 6px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .notification-badge {
+        font-size: 0.65rem;
+        padding: 1px 4px;
+        min-width: 14px;
+        height: 14px;
+        margin-left: 5px;
+    }
+}

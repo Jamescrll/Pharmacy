@@ -1,0 +1,48 @@
+/* 
+ * Additional fixes to make sure the header doesn't hide content 
+ * when in responsive mode
+ */
+
+/* Make sure header doesn't hide content */
+@media (max-width: 768px) {
+    .header {
+        position: relative !important;
+        top: auto !important;
+    }
+    
+    /* Add proper spacing for content */
+    main {
+        margin-top: 0;
+    }
+    
+    /* Ensure content doesn't get pushed down too far */
+    body {
+        padding-top: 0 !important;
+        margin-top: 0 !important;
+    }
+    
+    /* Fix height issues that might cause overlap */
+    .hero {
+        padding-top: 20px;
+    }
+    
+    /* Make sure the side drawer is still positioned correctly */
+    .side-drawer {
+        position: fixed;
+        top: 0;
+        z-index: 1001;
+    }
+    
+    .drawer-overlay {
+        position: fixed;
+        top: 0;
+        z-index: 1000;
+    }
+}
+
+/* Special case for the hero section */
+@media (max-width: 480px) {
+    .hero {
+        padding-top: 15px;
+    }
+}

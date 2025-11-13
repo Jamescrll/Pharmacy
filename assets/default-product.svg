@@ -1,0 +1,7 @@
+<!-- This is a placeholder SVG for default product image -->
+<svg width="300" height="300" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="300" fill="#f3f4f6"/>
+  <circle cx="150" cy="120" r="40" fill="#d1d5db"/>
+  <path d="M110 160c0-22.091 17.909-40 40-40s40 17.909 40 40v20H110v-20z" fill="#d1d5db"/>
+  <text x="150" y="220" text-anchor="middle" fill="#9ca3af" font-family="Arial, sans-serif" font-size="16">No Image</text>
+</svg>

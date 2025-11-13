@@ -1,0 +1,156 @@
+/* Responsive Promo Banner Adjustments */
+
+/* Default desktop layout - already in customer-style.css */
+
+/* Tablet adjustments */
+@media (max-width: 1024px) {
+    .banner-grid {
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 20px;
+    }
+    
+    .banner {
+        padding: 20px;
+    }
+    
+    .banner-content h2 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Mobile adjustments - make banners smaller and side by side */
+@media (max-width: 768px) {
+    .promo-banners {
+        padding: 30px 0;
+    }
+    
+    .banner-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: center;
+    }
+    
+    .banner {
+        padding: 14px;
+        flex: 0 0 calc(50% - 7px); /* Two banners side by side with gap */
+        max-width: calc(50% - 7px);
+        min-height: 150px; /* Smaller height */
+    }
+    
+    /* Make content more compact */
+    .banner-content {
+        max-width: 80%;
+    }
+    
+    .banner-content h3 {
+        font-size: 0.9rem;
+        margin-bottom: 3px;
+    }
+    
+    .banner-content h2 {
+        font-size: 1.3rem;
+        margin-bottom: 5px;
+    }
+    
+    .banner-content p {
+        font-size: 0.85rem;
+        margin-bottom: 3px;
+        line-height: 1.3;
+    }
+    
+    .discount-badge {
+        padding: 3px 10px;
+        font-size: 11px;
+        margin: 5px 0;
+    }
+    
+    .btn-banner {
+        padding: 6px 12px;
+        font-size: 13px;
+        margin-top: 8px;
+    }
+    
+    .banner-image {
+        font-size: 2rem;
+        opacity: 0.2; /* Make icon more transparent on mobile */
+    }
+}
+
+/* Extra small mobile - convert to scrollable horizontal list */
+@media (max-width: 480px) {
+    .promo-banners {
+        padding: 30px 0;
+    }
+
+    /* Make all banners horizontally scrollable */
+    .banner-grid {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding: 5px 0 15px; /* Space for scrollbar */
+        margin: 0;
+        padding-left: 0;
+        -webkit-overflow-scrolling: touch;
+        scroll-snap-type: x mandatory;
+        gap: 12px;
+        justify-content: center; /* Center the banners */
+        scrollbar-width: none; /* Firefox */
+    }
+    
+    .banner-grid::-webkit-scrollbar {
+        display: none; /* Hide scrollbar for Chrome/Safari */
+    }
+    
+    .banner {
+        flex: 0 0 220px; /* Smaller fixed width for scrolling */
+        max-width: 220px;
+        min-height: 130px; /* Smaller height */
+        scroll-snap-align: start;
+        box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+        padding: 12px; /* Smaller padding */
+    }
+    
+    /* Further optimize content for smallest screens */
+    .banner-content h3 {
+        font-size: 0.8rem;
+        margin-bottom: 2px;
+    }
+    
+    .banner-content h2 {
+        font-size: 1.1rem;
+        margin-bottom: 3px;
+    }
+    
+    .banner-content p {
+        font-size: 0.75rem;
+        line-height: 1.2;
+    }
+    
+    .discount-badge {
+        padding: 2px 6px;
+        font-size: 9px;
+        margin: 3px 0;
+    }
+    
+    .btn-banner {
+        padding: 4px 8px;
+        font-size: 11px;
+        margin-top: 4px;
+    }
+    
+    /* Make the icons more visible for small screens */
+    .banner-image {
+        font-size: 1.6rem;
+    }
+}
+
+/* Very small screens */
+@media (max-width: 360px) {
+    .banner {
+        flex: 0 0 190px; /* Even smaller width for tiny screens */
+        max-width: 190px;
+        min-height: 120px;
+        padding: 10px;
+    }
+}

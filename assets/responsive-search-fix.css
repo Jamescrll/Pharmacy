@@ -1,0 +1,36 @@
+/* Additional responsive search bar fixes */
+@media (max-width: 768px) {
+    .search-wrap {
+        margin-top: 5px;
+        margin-bottom: 5px;
+    }
+    
+    .search-suggestions {
+        width: 90%;
+        left: 5%;
+        right: 5%;
+    }
+    
+    /* Fix for main content to prevent header from hiding content */
+    main {
+        padding-top: 0;
+        margin-top: 0;
+    }
+    
+    /* Ensure top content is visible */
+    body {
+        padding-top: 0;
+    }
+}
+
+/* Adjust header spacing to accommodate smaller search bar */
+@media (max-width: 480px) {
+    .header-top {
+        padding: 10px 0 12px 0;
+    }
+    
+    /* Add more space between logo and search bar */
+    .header-top .container {
+        gap: 15px;
+    }
+}

@@ -1,0 +1,197 @@
+body {
+    background: #f8fbff;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+
+.login-center {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+}
+.login-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 8px 40px rgba(90,180,255,0.15), 0 2px 20px rgba(0,0,0,0.08);
+    padding: 20px 20px 16px 20px;
+    max-width: 340px;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 0.95rem;
+    transform: translateY(0);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255,255,255,0.2);
+
+}
+
+.login-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 50px rgba(90,180,255,0.20), 0 4px 25px rgba(0,0,0,0.12);
+}
+.login-logo img {
+    width: 80px;
+    margin-bottom: 10px;
+}
+.login-title {
+    font-size: 1.35rem;
+    color: #222;
+    margin-bottom: 2px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.welcome-msg {
+    color: #6c7a89;
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+.input-group-stacked {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+    text-align: left;
+}
+.input-label-stacked {
+    font-size: 0.98rem;
+    color: #222;
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+.input-group-stacked input[type="name"],
+.input-group-stacked input[type="email"],
+.input-group-stacked input[type="password"] {
+    padding: 12px 16px;
+    border-radius: 8px;
+    border: 1.5px solid #e0e3e7;
+    font-size: 0.95rem;
+    background: #fff;
+    transition: border-color 0.2s;
+    height: 44px;
+}
+.input-group-stacked input[type="email"]:focus,
+.input-group-stacked input[type="password"]:focus {
+    border-color: #2563eb;
+    outline: none;
+}
+.password-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.password-wrapper input[type="password"],
+.password-wrapper input[type="text"] {
+    width: 100%;
+    padding-right: 38px;
+}
+.toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    height: 22px;
+    width: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.98rem;
+    margin-bottom: 8px;
+    margin-top: -6px;
+}
+.login-options label {
+    color: #888;
+    font-size: 0.97rem;
+    font-weight: 400;
+}
+.forgot-link {
+    color: #2563eb;
+    text-decoration: none;
+    font-size: 0.98rem;
+}
+.forgot-link:hover {
+    text-decoration: underline;
+}
+.login-btn {
+    background: #5a6ff0;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 0;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 6px;
+    margin-bottom: 2px;
+    transition: background 0.2s;
+    height: 44px;
+}
+.login-btn:hover {
+    background: #2563eb;
+}
+.login-btn-google {
+    background: #fff;
+    color: #222;
+    border: 1.5px solid #e0e3e7;
+    border-radius: 8px;
+    padding: 12px 0;
+    font-size: 1.05rem;
+    font-weight: 500;
+    cursor: pointer;
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+.login-btn-google:hover {
+    border-color: #2563eb;
+    box-shadow: 0 2px 8px rgba(90,180,255,0.10);
+}
+.google-icon {
+    width: 22px;
+    height: 22px;
+    margin-right: 6px;
+}
+.login-footer {
+    text-align: center;
+    margin-top: 10px;
+    color: #6c7a89;
+    font-size: 0.98rem;
+}
+.login-footer a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+}
+.login-footer a:hover {
+    text-decoration: underline;
+}
+.error-msg {
+    background: #ffeaea;
+    color: #d32f2f;
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    text-align: center;
+    font-size: 0.98rem;
+}
+@media (max-width: 500px) {
+    .login-card {
+        padding: 18px 6vw 18px 6vw;
+        max-width: 98vw;
+    }
+}

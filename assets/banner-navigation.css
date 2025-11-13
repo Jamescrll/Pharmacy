@@ -1,0 +1,85 @@
+/* Banner Navigation Buttons */
+.banner-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    border: none;
+    transition: all 0.3s ease;
+    color: #20bfa9;
+}
+
+.banner-nav:hover {
+    background-color: #20bfa9;
+    color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.banner-nav i {
+    font-size: 16px;
+}
+
+.banner-prev {
+    left: 10px;
+}
+
+.banner-next {
+    right: 10px;
+}
+
+/* Adapt navigation buttons for mobile */
+@media (max-width: 480px) {
+    .banner-nav {
+        width: 30px;
+        height: 30px;
+        top: 45%; /* Position slightly higher for smaller banners */
+    }
+    
+    .banner-nav i {
+        font-size: 14px;
+    }
+    
+    .banner-prev {
+        left: 4px;
+    }
+
+    .banner-next {
+        right: 4px;
+    }
+}
+
+/* Hide navigation buttons on very small screens */
+@media (max-width: 360px) {
+    .banner-nav {
+        width: 26px;
+        height: 26px;
+    }
+    
+    .banner-nav i {
+        font-size: 12px;
+    }
+}
+
+/* Hide navigation buttons on very large screens where all banners are visible */
+@media (min-width: 1200px) {
+    .banner-nav {
+        display: none;
+    }
+}
+
+/* Position container relative for absolute positioning of buttons */
+.promo-banners .container {
+    position: relative;
+    padding-left: 15px;
+    padding-right: 15px;
+    overflow: hidden;
+}
